@@ -1,27 +1,27 @@
 
 <h1 align="left">Project Description</h1>
-<p>The project Hospital Management System includes patient registration, data storage in the system, and computerized billing in the pharmacy and labs. The web application has the capability of assigning a unique id to each patient and automatically storing the details of each patient and staff member.It has a search function to determine the current status of each room. Using the id, the user can look up a doctor's availability and patient information.</p>
+<p>Hotel Management Systems helps Manager of hotel to manage all the activities of the hotel using a web-application. Manager can add rooms, Manage 
+ Employees and  list other hotel services. Customers can view and book hotels. </p>
 
 *
 <h1 align="left">Team Members</h1>
 <table border="0" cellspacing="0" cellpadding="0" role="table">
   <tbody><tr>
     <td align="center" valign="center">
-<img src="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Tej.jpg" width="250"><br>Sai Teja Koribilli (<a href="mailto:sk30386n@pace.edu">sk30386n@pace.edu</a>)</td>
+<img src="https://github.com/sathwikMudenti/Project_images/blob/main/sathwik.jpg" width="250"><br>Sathwik Mudenti (<a href="mailto:sm61647n@pace.edu">sm61647n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/JIgarEdited.jpg" width="250"><br>Jigar J Shah (<a href="mailto:js19134n@pace.edu">js19134n@pace.edu</a>)</td>
+<img src="https://github.com/sathwikMudenti/Project_images/blob/main/brunda.jpg" width="250"><br>Brundha Reddy(<a href="mailto:Bs49506n@pace.edu">Bs49506n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Kul.jpg" width="250"><br>Kuldeep Raj Kaluvala (<a href="mailto:kk63804n@pace.edu">kk63804n@pace.edu</a>)</td>
+<img src="https://github.com/sathwikMudenti/Project_images/blob/main/naresh.jpg" width="250"><br>Naresh Babu Chinta(<a href="mailto:nc04076@pace.edu">nc04076@pace.edu</a>)</td>
   </tr>
   <tr>
     <td align="center" valign="center">
-<img src="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/monica.jpg" width="250"><br>Mounika Thalla<br>(<a href="mailto:mt2994n@pace.edu">mt2994n@pace.edu</a>)</td>
+<img src="https://github.com/sathwikMudenti/Project_images/blob/main/manasa.jpg" width="250"><br>ManasaDharini<br>(<a href="mailto:md77225@pace.edu">md77225@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Nikki.jpg" width="250"><br>Sai Nikhil Kesireddy (<a href="mailto:sk65032n@pace.edu">sk65032n@pace.edu</a>)</td>
+<img src="https://github.com/sathwikMudenti/Project_images/blob/main/varun.jpg" width="250"><br>Varun Reddy(<a href="mailto:vd18391n@pace.edu">vd18391n@pace.edu</a>)</td>
 <td align="center" valign="center">
-<img src="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Bindu.jpg" width="250"><br>Bindhu Valishetti(<a href="mailto:bv91897n@pace.edu">bv91897n@pace.edu</a>)</td>
+
   </tr>
 <tr>
-    <td align="center" valign="center">
-<img src="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Shiv.jpg" width="250"><br>Shivansh Tomar <br>(<a href="mailto:st37179p@pace.edu">st37179p@pace.edu</a>)</td>
+   
 </tbody></table>
