@@ -43,6 +43,7 @@
 </td>
   </tr>
 
+
 <h2>CS691 - Fall 2022 Deliverables</h2>
 <p>Sprint 1 Presentation</p>
 <ol>
@@ -52,3 +53,6 @@
 <br>*  <a id="user-content-raw-url" href="https://github.com/sathwikMudenti/Project_images/blob/main/HOTEL%20MANAGEMENT%20PPT1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 </li>
 </ol>
+</tr>
+*
+
