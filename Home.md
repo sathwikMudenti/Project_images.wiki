@@ -42,17 +42,15 @@
 <img src="https://github.com/sathwikMudenti/Project_images/blob/main/mongo.png" width="50">
 </td>
   </tr>
+</tbody></table>
 
 
-<h2>CS691 - Fall 2022 Deliverables</h2>
-<p>Sprint 1 Presentation</p>
-<ol>
-<li>
-<a href="https://www.youtube.com/watch?v=rUPFWrWReV8" rel="nofollow">Watch Deliverable 1 Presentation Video</a>
-<br>*  <a href="https://docs.google.com/presentation/d/1bH34X3qj3s-YdBMelHfE52-eo_ArE2EB/edit#slide=id.p1">View Deliverable 1 Presentation Slides as PDF</a>
-<br>*  <a id="user-content-raw-url" href="https://github.com/sathwikMudenti/Project_images/blob/main/HOTEL%20MANAGEMENT%20PPT1.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-</li>
-</ol>
-</tr>
+
+
+
+
+
+
+
 *
 
