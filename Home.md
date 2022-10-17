@@ -43,6 +43,10 @@
 </td>
   </tr>
 </tbody></table>
+<h2>Personas</h2>
+<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/persona1.png">Persona1</a>
+<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/persona2.png">Persona2</a>
+<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/persona3.png">Persona3</a>
 
 <h2>CS691 - Fall 2022 Deliverables</h2>
 <p>Sprint 1 Presentation</p>
@@ -53,6 +57,7 @@
 <br>*  <a id="[user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pptx](https://github.com/sathwikMudenti/Project_images/blob/main/HOTEL%20MANAGEMENT%20PPT1.pptx)">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 </li>
 </ol>
+
 
 
 
