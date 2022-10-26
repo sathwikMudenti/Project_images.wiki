@@ -41,9 +41,9 @@ From the image of the food captured , we determine the classifier of food (such 
 <table border="0" cellspacing="0" cellpadding="0" role="table">
   <tbody><tr>
     <td align="center" valign="center">
-<img src="https://github.com/sathwikMudenti/Project_images/blob/main/reac.png" width="50">
+<img src="https://github.com/sathwikMudenti/Project_images/blob/main/keras.png" width="50">
     <td align="center" valign="center">
-<img src="https://github.com/sathwikMudenti/Project_images/blob/main/node.png" width="50">
+<img src="https://github.com/sathwikMudenti/Project_images/blob/main/react%20js.png" width="50">
     <td align="center" valign="center">
 <img src="https://github.com/sathwikMudenti/Project_images/blob/main/express.jfif" width="50">
      <td align="center" valign="center">
@@ -57,6 +57,11 @@ From the image of the food captured , we determine the classifier of food (such 
 <br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(23).png">Persona3</a>
 <br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(23).png">Persona4</a>
 <br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(24).png">Persona5</a>
+
+<h2>Personas</h2>
+<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(20).png">Persona1</a>
+<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(21).png">Persona2</a>
+<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(23).png">Persona3</a>
 
 
 
