@@ -1,6 +1,14 @@
 
-<h1 align="left">Project Description</h1>
+<h1 align="left">Problem Statement</h1>
 <p>People like to taste different cuisine and choose the most appealing food. They are concerned with diet restrictions such as gluten-free, vegan, ketosis, peanut-allergy and calorie count. We would like to provide an easy solution to making healthy and good looking food to that fits your daily calorie consumption limit. </p>
+
+<h1 align="left">Project Description</h1>
+<p>The project focuses on three major problem statements:
+1.Food classification.
+2.Recepie Generation.
+3.Calorie Estimation. 
+
+From the image of the food captured , we determine the classifier of food (such as donut, pizza, Burger),identify the calorie count and describe the cooking procedure of the food .With this information, an informed decision can be made on making the item or not.</p>
 
 
 <h1 align="left">Team Members</h1>
