@@ -75,8 +75,8 @@ From the image of the food captured , we determine the classifier of food (such 
 <ol>
 <li>
 <a href="[https://youtu.be/f2jrdA6GgGU" rel="nofollow">Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=rUPFWrWReV8&t=36)</a>
-<br>*  <a href="https://docs.google.com/presentation/d/1bH34X3qj3s-YdBMelHfE52-eo_ArE2EB/edit#slide=id.p1">View Deliverable 1 Presentation Slides as PDF</a>
-<br>*  <a id="[user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pptx](https://github.com/sathwikMudenti/Project_images/blob/main/HOTEL%20MANAGEMENT%20PPT1.pptx)">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br>*  <a href="https://github.com/sathwikMudenti/Project_images">View Deliverable 1 Presentation Slides as PDF</a>
+<br>*  <a id="[user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pptx](https://github.com/sathwikMudenti/Project_images)">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 </li>
 </ol>
 
