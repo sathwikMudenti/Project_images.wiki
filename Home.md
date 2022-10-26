@@ -52,9 +52,13 @@ From the image of the food captured , we determine the classifier of food (such 
   </tr>
 </tbody></table>
 <h2>Personas</h2>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/persona1.png">Persona1</a>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/persona2.png">Persona2</a>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/persona3.png">Persona3</a>
+<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(20).png">Persona1</a>
+<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(21).png">Persona2</a>
+<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(23).png">Persona3</a>
+<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(23).png">Persona3</a>
+<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(24).png">Persona3</a>
+
+
 
 <h2>CS691 - Fall 2022 Deliverables</h2>
 <p>Sprint 1 Presentation</p>
