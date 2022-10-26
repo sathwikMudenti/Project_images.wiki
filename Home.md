@@ -1,6 +1,6 @@
 
 <h1 align="left">Project Description</h1>
-<p>Hotel Management System is a web-based application. This application helps the manager of the hotel to control the activities of the hotel using application. Hotel management system provides room booking, employee management and other necessary hotel management features. The system allows the manager to post available rooms in the system. Customers can check availability and make a reservation. Manager(Admin) has the flexibility of either approving or disapproving the customer's booking request. Other hotel services can also be viewed by the customers and can be availed by customers. </p>
+<p>People like to taste different cuisine and choose the most appealing food. They are concerned with diet restrictions such as gluten-free, vegan, ketosis, peanut-allergy and calorie count. We would like to provide an easy solution to making healthy and good looking food to that fits your daily calorie consumption limit. </p>
 
 
 <h1 align="left">Team Members</h1>
