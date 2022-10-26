@@ -48,6 +48,8 @@ From the image of the food captured , we determine the classifier of food (such 
 <img src="https://github.com/sathwikMudenti/Project_images/blob/main/tensorflow.png" width="70">
      <td align="center" valign="center">
 <img src="https://github.com/sathwikMudenti/Project_images/blob/main/download.png" width="70">
+     <td align="center" valign="center">
+<img src="https://github.com/sathwikMudenti/Project_images/blob/main/Python-logo-notext.svg.png" width="70">
 </td>
   </tr>
 </tbody></table>
@@ -58,10 +60,6 @@ From the image of the food captured , we determine the classifier of food (such 
 <br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(23).png">Persona4</a>
 <br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(24).png">Persona5</a>
 
-<h2>Personas</h2>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(20).png">Persona1</a>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(21).png">Persona2</a>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(23).png">Persona3</a>
 
 
 
