@@ -1,6 +1,6 @@
 
 <h1 align="left">Problem Statement</h1>
-<p>People like to taste different cuisine and choose the most appealing food. They are concerned with diet restrictions such as gluten-free, vegan, ketosis, peanut-allergy and calorie count. We would like to provide an easy solution to making healthy and good looking food to that fits your daily calorie consumption limit. </p>
+<p>People like to taste different cuisine and choose the most appealing food. They are concerned with diet restrictions such as gluten-intolerance, lactose-intolerance ,vegan-non vegan, ketosis, peanut-allergy and calorie count. We would like to provide an easy solution to choose food that fits your lifestyle.</p>
 
 <h1 align="left">Project Description</h1>
 <p>The project focuses on three major problem statements:<br>
