@@ -45,9 +45,9 @@ From the image of the food captured , we determine the classifier of food (such 
     <td align="center" valign="center">
 <img src="https://github.com/sathwikMudenti/Project_images/blob/main/react%20js.png" width="50">
     <td align="center" valign="center">
-<img src="https://github.com/sathwikMudenti/Project_images/blob/main/express.jfif" width="50">
+<img src="https://github.com/sathwikMudenti/Project_images/blob/main/tensorflow.png" width="50">
      <td align="center" valign="center">
-<img src="https://github.com/sathwikMudenti/Project_images/blob/main/mongo.png" width="50">
+<img src="https://github.com/sathwikMudenti/Project_images/blob/main/download.png" width="50">
 </td>
   </tr>
 </tbody></table>
