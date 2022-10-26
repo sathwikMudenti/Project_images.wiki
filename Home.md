@@ -55,8 +55,8 @@ From the image of the food captured , we determine the classifier of food (such 
 <br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(20).png">Persona1</a>
 <br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(21).png">Persona2</a>
 <br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(23).png">Persona3</a>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(23).png">Persona3</a>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(24).png">Persona3</a>
+<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(23).png">Persona4</a>
+<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Screenshot%20(24).png">Persona5</a>
 
 
 
