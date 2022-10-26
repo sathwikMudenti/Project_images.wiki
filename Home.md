@@ -71,11 +71,11 @@ From the image of the food captured , we determine the classifier of food (such 
 
 
 <h2>CS691 - Fall 2022 Deliverables</h2>
-<p>Sprint 1 Presentation</p>
+<p>Sprint 2 Presentation</p>
 <ol>
 <li>
-<a href="[https://youtu.be/f2jrdA6GgGU" rel="nofollow">Watch Deliverable 1 Presentation Video]</a>
-<br>*  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/deliverible.pptx">View Deliverable 1 Presentation Slides as PDF</a>
+
+<br>*  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/deliverible.pptx">View Deliverable 2 Presentation Slides as PDF</a>
 <br>*  <a id="[user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pptx](https://github.com/sathwikMudenti/Project_images/blob/main/deliverible.pptx)">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 </li>
 </ol>
