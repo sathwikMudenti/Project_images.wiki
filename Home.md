@@ -41,13 +41,13 @@ From the image of the food captured , we determine the classifier of food (such 
 <table border="0" cellspacing="0" cellpadding="0" role="table">
   <tbody><tr>
     <td align="center" valign="center">
-<img src="https://github.com/sathwikMudenti/Project_images/blob/main/keras.png" width="50">
+<img src="https://github.com/sathwikMudenti/Project_images/blob/main/keras.png" width="70">
     <td align="center" valign="center">
-<img src="https://github.com/sathwikMudenti/Project_images/blob/main/react%20js.png" width="50">
+<img src="https://github.com/sathwikMudenti/Project_images/blob/main/react%20js.png" width="70">
     <td align="center" valign="center">
-<img src="https://github.com/sathwikMudenti/Project_images/blob/main/tensorflow.png" width="50">
+<img src="https://github.com/sathwikMudenti/Project_images/blob/main/tensorflow.png" width="70">
      <td align="center" valign="center">
-<img src="https://github.com/sathwikMudenti/Project_images/blob/main/download.png" width="50">
+<img src="https://github.com/sathwikMudenti/Project_images/blob/main/download.png" width="70">
 </td>
   </tr>
 </tbody></table>
