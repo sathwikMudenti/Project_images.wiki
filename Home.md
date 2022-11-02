@@ -82,5 +82,4 @@ From the image of the food captured , we determine the classifier of food (such 
 
 
 
-*
 
