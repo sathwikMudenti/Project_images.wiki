@@ -70,6 +70,7 @@ From the image of the food captured , we determine the classifier of food (such 
 <li>
 
 <br> <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Promoting%20Healthy%20Eating%20PPT%20(1).pptx">View Deliverable 2 Presentation Slides as PDF</a>
+<a href="[https://youtu.be/CBZZxj2tDic" rel="nofollow">Watch Deliverable 2 Presentation Video](https://youtu.be/CBZZxj2tDic)</a>
 </li>
 </ol>
 
