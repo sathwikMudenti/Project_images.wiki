@@ -41,7 +41,7 @@ From the image of the food captured , we determine the classifier of food (such 
 <table border="0" cellspacing="0" cellpadding="0" role="table">
   <tbody><tr>
     <td align="center" valign="center">
-<img src="https://github.com/sathwikMudenti/Project_images/blob/main/tech.png" width="280">
+<img src="https://github.com/sathwikMudenti/Project_images/blob/main/tech.png" width="440">
     <td align="center" valign="center">
 
 </td>
