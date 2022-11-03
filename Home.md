@@ -57,8 +57,8 @@ From the image of the food captured , we determine the classifier of food (such 
 
 
 <h2>Retrospective</h2>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/whatwent.png.png">Retrospective1</a>
-<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/improved.png">Retrospective2</a>
+<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/retro1.png">Retrospective1</a>
+<br>  <a href="https://github.com/sathwikMudenti/Project_images/blob/main/retro2.png">Retrospective2</a>
 
 
 
