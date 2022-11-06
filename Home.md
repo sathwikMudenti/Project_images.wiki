@@ -1,8 +1,8 @@
 
-<h1 align="left">Problem Statement</h1>
+<h1 align="left">Project description</h1>
 <p>People like to taste different cuisine and choose the most appealing food. They are concerned with diet restrictions such as gluten-intolerance, lactose-intolerance ,vegan-non vegan, ketosis, peanut-allergy and calorie count. We would like to provide an easy solution to choose food that fits your lifestyle.</p>
 
-<h1 align="left">Project Description</h1>
+<h1 align="left">Problem statement</h1>
 <p>The project focuses on three major problem statements:<br>
 1.Food classification.<br>
 2.Recepie Generation.<br>
