@@ -75,6 +75,13 @@ From the image of the food captured , we determine the classifier of food (such 
 </ol>
 
 
+<p>Sprint 3 Presentation</p>
+<ol>
+<li>
+
+<br> <a href="https://github.com/sathwikMudenti/Project_images/blob/main/Promoting%20Healthy%20Eating%20PPT.pptx">View Deliverable 3 Presentation Slides as PDF</a>
+<br><a href="https://youtu.be/6wCMW3S-w6Q" rel="nofollow">Watch Deliverable 3 Presentation Video(https://youtu.be/6wCMW3S-w6Q</a>
+
 
 
 
